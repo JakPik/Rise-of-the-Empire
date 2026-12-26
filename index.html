@@ -15,6 +15,7 @@
 	<div class="header_block">
 	<img src="Images/dungeons-and-dragons.png" alt="D&D Logo" id="logo"/>
     <h1>Rise of the Empire</h1>
+    <a href="#under-the-red-glass" id="red-glass-link" style="color:inherit">Under the Red Glass</a>
 	</div>
   </header>
 
@@ -67,5 +68,11 @@
   <script src="source/JS/parser.js"></script>
   <script src="source/JS/block_builder.js"></script> 
   <script src="source/JS/script.js"></script>
+<script>
+  document.getElementById('red-glass-link').addEventListener('click', function(event) {
+    event.preventDefault();
+    loadMarkdownPage('Under the Red Glass/Úvod.md');
+  });
+</script>
 </body>
 </html>
