@@ -1,0 +1,6 @@
+{
+    "setup": {
+        "image": "Images/svet.jpg",
+        "image_size": [5504, 8192]
+    }
+}

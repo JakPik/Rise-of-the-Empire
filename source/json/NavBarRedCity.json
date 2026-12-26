@@ -1,0 +1,71 @@
+{
+  "notes": {
+    "Locations": {
+      "Společenství obchodních měst": {
+        "Města": {
+          "Harglast.md": [],
+          "Imdolphyn.md": [],
+          "Rameko.md": [],
+          "Sambrail.md": [],
+          "Tarmalune.md": [],
+          "Moraba.md": [],
+          "Duskland.md": [],
+          "Mreyelundar.md": [],
+          "Tarsith.md": [],
+          "Lylorm.md": [],
+          "Marruk.md": []
+        },
+        "O SOM.md": []
+      }
+    },
+    "Monster manual": {},
+    "NPCs": {
+      "Moraba": {
+        "Princ Ashram.md": [],
+        "Kapitán Dahra.md": [],
+        "Hakim.md": [],
+        "Homayoun.md": [],
+        "Javed a Masha.md": [],
+        "Mahmoun.md": []
+      }
+    },
+    "Players": {
+      "Józa": {
+        "Joza.md": [],
+        "Joza_Myšlenky_Cíle.md": [
+          "ALGAAR"
+        ]
+      },
+      "Goliath": {
+        "Goliath.md": [],
+        "Goliath_Myšlenky_Cíle.md": [
+          "ALGAAR"
+        ]
+      }
+    },
+    "Politics": {
+      "Organizace": {
+        "Naboženství": {
+          "Druidizmus.md": []
+        }
+      },
+      "Světové události.md": [],
+      "Vlády": {
+        "Fimbrul.md": [],
+        "Gontal.md": [],
+        "Selkor.md": [],
+        "Společenství obchodních měst.md": [],
+        "Sword Lands.md": []
+      }
+    },
+    "Quests": {
+      "Rudé město.md": []
+    },
+    "Sessions": {
+      "Session_1.md": [],
+      "Session_2.md": [],
+      "Session_3.md": [],
+      "Session_4.md": []
+    }
+  }
+}

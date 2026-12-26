@@ -1,13 +1,186 @@
 {
   "notes": {
     "Locations": {
-      "Bronzova Vesnice.md": {}
+      "Eskord": {
+        "Města": {
+          "Argul.md": [],
+          "Belphins hold.md": [],
+          "Fire Trees.md": [],
+          "Hull.md": [],
+          "Ironhaar.md": [],
+          "Kriegurd.md": [],
+          "Maják Krag.md": [],
+          "Misthaws.md": [],
+          "Nornglast.md": [],
+          "Pardum.md": [],
+          "Raurorh.md": [],
+          "Saril.md": [],
+          "Severní luz.md": [],
+          "Stormhelm.md": []
+        },
+        "O Eskordu.md": [],
+        "Příroda": {
+          "Oroth.md": [],
+          "Severní vřesoviště.md": [],
+          "Storské jeskině.md": [],
+          "Velký průchod.md": [],
+          "Velký strom.md": []
+        }
+      },
+      "Fimbrul": {
+        "O Fimbrulu.md": []
+      },
+      "Gontal": {
+        "Města": {
+          "Anlibar.md": [],
+          "Bresta.md": [],
+          "Dranor.md": [],
+          "Drenta.md": [],
+          "Elara.md": [],
+          "Gontal.md": [],
+          "Kaelen.md": [],
+          "Lyndor.md": [],
+          "Rimlost.md": [],
+          "Sierrak.md": [],
+          "Sylvas.md": [],
+          "Szant.md": [],
+          "Szunt.md": [],
+          "Velandilmur.md": [],
+          "Vermont.md": []
+        },
+        "O Gontalu.md": [],
+        "Příroda": {
+          "Zelkarské ruiny.md": []
+        }
+      },
+      "Selkor": {
+        "O Selkoru.md": []
+      },
+      "Společenství obchodních měst": {
+        "Města": {
+          "Harglast.md": [],
+          "Imdolphyn.md": [],
+          "Rameko.md": [],
+          "Sambrail.md": [],
+          "Tarmalune.md": []
+        },
+        "O SOM.md": []
+      },
+      "Sword Lands": {
+        "Města": {
+          "Aldreth.md": [],
+          "Elakdet.md": [],
+          "Fanedown.md": [],
+          "Greida.md": [],
+          "Harimmon.md": [],
+          "Kivar.md": [],
+          "Kovolot.md": [],
+          "Krour.md": [],
+          "Rost.md": [],
+          "Strobad.md": [],
+          "Strund.md": [],
+          "Ulark.md": [],
+          "Zipperdam.md": []
+        },
+        "O Sword Lands.md": [],
+        "Příroda": {
+          "Dlouhá bažina.md": [],
+          "Tantulp-Sundarrske hory.md": [],
+          "Velká rostská věž.md": [],
+          "Velká stardurská věž.md": [],
+          "Zapomenuté pobřeží.md": [],
+          "Zřícené brány Harrimonu.md": []
+        }
+      }
+    },
+    "Monster manual": {
+      "Spirit Shadow.md": [],
+      "Vlkodlak.md": [],
+      "Želešák.md": []
     },
     "NPCs": {
-      "Frantisek.md": {}
+      "Elakdet": {
+        "Aimi Akira.md": [
+          "--DEAD--"
+        ],
+        "Akemi Akira.md": [
+          "--DEAD--"
+        ],
+        "Akiko Ishimoto.md": [],
+        "Akira Akira.md": [],
+        "Amaterasu Akira.md": [
+          "--DEAD--"
+        ],
+        "Haruto Okamota.md": [],
+        "Kei Ishimoto.md": [],
+        "Kenta Matsuda.md": [],
+        "Naoki.md": [],
+        "Osamu Okamota.md": [],
+        "Shin Okamota.md": [],
+        "Stinovy vestec.md": []
+      },
+      "Kriegurd": {
+        "Culmika.md": [
+          "ALGAAR"
+        ],
+        "Kharan.md": [
+          "ALGAAR"
+        ],
+        "Lorgotin.md": [
+          "ALGAAR"
+        ],
+        "Prapal.md": [
+          "ALGAAR"
+        ]
+      },
+      "Okolí elakdetu": {
+        "Azura.md": [
+          "LYBA"
+        ],
+        "Carodejka.md": [],
+        "Skelgrond.md": [
+          "--DEAD--"
+        ]
+      }
+    },
+    "Players": {
+      "Algaar": {
+        "Algaar.md": [],
+        "Myšlenky_Cíle.md": [
+          "ALGAAR"
+        ]
+      },
+      "Krag.md": [],
+      "Lyba.md": [],
+      "Raal.md": [],
+      "Sadosu.md": [],
+      "Tohru.md": []
+    },
+    "Politics": {
+      "Organizace": {
+        "Naboženství": {
+          "Dračí.md": [],
+          "Druidizmus.md": [],
+          "Kult Aqua.md": []
+        }
+      },
+      "Světové události.md": [],
+      "Vlády": {
+        "Fimbrul.md": [],
+        "Gontal.md": [],
+        "Selkor.md": [],
+        "Společenství obchodních měst.md": [],
+        "Sword Lands.md": []
+      }
     },
     "Quests": {
-      "Ztraceny nahrdelnik.md": {}
+      "Kovářova těžba.md": [],
+      "Kámen z hvězd.md": [],
+      "Mizející rybáři.md": [],
+      "Rozhovor s neživým Druidem.md": [],
+      "Zpráva.md": [
+        "ALGAAR"
+      ]
     },
     "Sessions": {
       "Session 1.md": {}
@@ -24,9 +197,12 @@
       "Locations": {
         "Akademie Stříbrného moře.md": {}
       }
+      "Session 1.md": [],
+      "Session 2.md": [],
+      "Session 3.md": [],
+      "Session 4.md": [],
+      "Session 5.md": [],
+      "Session 6.md": []
     }
-  },
-  "Images": {
-    "frantisek.jpg": {}
   }
 }

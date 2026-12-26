@@ -1,6 +1,6 @@
 main {
     min-height: 100vh;
-    background-image: url(../../Images/paper.jpg);
+    background-image: url(../../Images/page_ui/paper.jpg);
     background-size: cover;
 	transition: all 0.3s ease;
     display: grid;
@@ -12,7 +12,7 @@ main {
   border-right: 1px solid #000000;
   padding: 0;
   transition: all 0.5s ease;
-  background-image: url(../../Images/wood.jpg);
+  background-image: url(../../Images/page_ui/wood.jpg);
   background-size:cover;
   overflow: hidden;
 }
@@ -26,7 +26,7 @@ main {
 #content {
   font-family:'Times New Roman', Times, serif;
   border-radius: 20px;
-  border: 2px solid #00000075;
+  border: 2px solid   #00000075;
   padding: 10px;
   margin: 20px;
   background-color: #c9a97a;
@@ -89,10 +89,15 @@ ul {
     border-left: #000000 solid;
     color: rgb(208, 181, 145);
     overflow-y: auto;
+    max-height: 99vh;
+    scrollbar-color: #ffffff30 transparent;
+    scrollbar-arrow-color: transparent transparent;
+    
 }
 
 .Nav_Body a {
     color: rgb(246, 204, 148);
+    text-decoration: none;
 }
 
 .collapsible-list {
@@ -108,4 +113,8 @@ ul {
 .collapsible-list .toggle {
   cursor: pointer;
   user-select: none;   /* prevents text selection */
+}
+
+.backLink {
+  cursor: pointer;
 }
