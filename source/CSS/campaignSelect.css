@@ -101,3 +101,9 @@ main {
 #camp2 { background-image: url('../../Images/page_ui/neverwitch_bg.jpg'); }
 #camp3 { background-image: url('../../Images/page_ui/red_city_bg.jpg'); }
 #camp4 { background-image: url('../../Images/page_ui/hut.jpg'); }
+#camp5 {
+    background-image: url('../../Images/redglasswalpaper.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
